@@ -1,0 +1,18 @@
+# 소스코드 전부 제외 (공개 레포에는 latest.json만 유지)
+*.js
+*.html
+*.css
+*.json
+*.md
+
+# latest.json만 허용
+!latest.json
+
+# 기타
+node_modules/
+dist/
+*.zip
+.DS_Store
+.claude/
+icons/
+package-lock.json
